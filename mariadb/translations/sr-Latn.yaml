@@ -1,0 +1,13 @@
+---
+configuration:
+  databases:
+    name: Baze podataka
+    description: Nazivi baza podataka.
+  logins:
+    name: Korisnički nalozi
+    description: U ovom odeljku se definišu korisnici koji se prave u MariaDB-u.
+  rights:
+    name: Prava
+    description: U ovom odeljku se korisnicima dodeljuju prava u MariaDB-u.
+network:
+  3306/tcp: Port za pristup bazi podataka.
