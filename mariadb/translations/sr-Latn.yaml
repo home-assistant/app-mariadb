@@ -5,9 +5,9 @@ configuration:
     description: Nazivi baza podataka.
   logins:
     name: Korisnički nalozi
-    description: Ovaj odeljak definiše kreiranje korisnika u MariaDB-u.
+    description: U ovom odeljku se definišu korisnici koji se prave u MariaDB-u.
   rights:
-    name: Prava pristupa
-    description: Ovaj odeljak dodeljuje privilegije korisnicima u MariaDB-u.
+    name: Prava
+    description: U ovom odeljku se korisnicima dodeljuju prava u MariaDB-u.
 network:
-  3306/tcp: Port za pristup sistemu baze podataka.
+  3306/tcp: Port za pristup bazi podataka.
